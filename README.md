@@ -1,4 +1,3 @@
-# Павел Фролов (Pavel Frolov)
 
 **System Administrator / DevOps & SRE / Python Automation** · Калининград
 
@@ -17,4 +16,4 @@
 ### Избранные проекты
 
 - **[akeno-horizon](https://github.com/FletusV3/akeno-horizon)** — персональный голосовой и Telegram AI-ассистент (`Gemini` + `Vosk` + `Piper`) с мониторингом распределённых серверов, синхронизацией расписания с Google Calendar и автогенератором живого веб-дайджеста **Horizon**.
-- **[github-bukvar](https://github.com/FletusV3/github-bukvar)** — краткая шпаргалка по работе с Git и GitHub.
+
