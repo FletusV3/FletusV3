@@ -1,5 +1,5 @@
 
-**System Administrator / DevOps & SRE / Python Automation** · Калининград
+**System Administrator / DevOps & SRE / Python Automation** 
 
 Занимаюсь администрированием Linux-инфраструктуры, контейнеризацией, сетевой маршрутизацией, мониторингом и автоматизацией процессов с использованием Python и AI API.
 
