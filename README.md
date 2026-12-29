@@ -16,4 +16,6 @@
 ### Избранные проекты
 
 - **[akeno-horizon](https://github.com/FletusV3/akeno-horizon)** — персональный голосовой и Telegram AI-ассистент (`Gemini` + `Vosk` + `Piper`) с мониторингом распределённых серверов, синхронизацией расписания с Google Calendar и автогенератором живого веб-дайджеста **Horizon**.
+- **[rdp-monitoring-stack](https://github.com/FletusV3/rdp-monitoring-stack)** — стек наблюдаемости, алертинга и отказоустойчивости для Windows Terminal Server (`windows_exporter` + `Prometheus` + `Grafana` + `Webhook Bridge`).
+- **[messenger-task-bot](https://github.com/FletusV3/messenger-task-bot)** — Docker-бот на Python для автоматической постановки задач в TickTick и Jira прямо из Яндекс Мессенджера / Телемоста.
 
